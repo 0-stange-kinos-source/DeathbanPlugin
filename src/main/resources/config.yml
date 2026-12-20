@@ -1,0 +1,28 @@
+deathban:
+  enabled: true
+  duration: 1d
+
+vexbot:
+  remove-command: "vexbot remove %bot%"
+
+messages:
+  prefix: "&8[&6Deathban&8] &7"
+  no-permission: "&cYou do not have permission."
+  usage: "&cUsage: /deathban <enable|disable|time <duration>|status|unban <player>|bypass <add|remove|list> [player]>"
+  state-on: "&aenabled"
+  state-off: "&cdisabled"
+  deathban-enabled: "&aDeathban enabled."
+  deathban-disabled: "&cDeathban disabled."
+  time-set: "&aDeathban duration set to &f%time%&a."
+  time-invalid: "&cInvalid duration. Examples: 30s, 15m, 2h, 1d or plain seconds."
+  status: "&7Deathban: %state% &8| &7Duration: &f%time% &8| &7Bypassed players: &f%count%"
+  unbanned: "&a%player% has been unbanned."
+  not-banned: "&c%player% is not banned."
+  unknown-player: "&cUnknown player: %player%"
+  bypass-added: "&a%player% now bypasses the deathban."
+  bypass-removed: "&a%player% no longer bypasses the deathban."
+  bypass-already: "&c%player% is already on the bypass list."
+  bypass-not: "&c%player% is not on the bypass list."
+  bypass-list: "&7Bypass list: &f%list%"
+  kick-message: "&cYou died!\n&7You are deathbanned for &e%time%&7."
+  ban-reason: "Deathban: you died"

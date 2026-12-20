@@ -1,0 +1,26 @@
+name: Deathban
+version: '${project.version}'
+main: de.deathban.Deathban
+api-version: '1.21'
+description: Temporary deathbans (works together with NickPlugin)
+softdepend: [VexBot]
+
+commands:
+  deathban:
+    description: Manage the deathban system
+    usage: /deathban <enable|disable|time|status|unban|bypass>
+    permission: deathban.admin
+
+permissions:
+  deathban.admin:
+    description: Manage the deathban system
+    default: op
+  deathban.bypass:
+    description: Not banned on death
+    default: op
+  deathban.*:
+    description: All deathban permissions
+    default: op
+    children:
+      deathban.admin: true
+      deathban.bypass: true
